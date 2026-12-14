@@ -7,6 +7,9 @@ from pathlib import Path
 from mcp import ClientSession, StdioServerParameters, types
 from mcp.client.stdio import stdio_client
 from openai import AsyncOpenAI
+from dotenv import load_dotenv
+
+load_dotenv(Path(__file__).resolve().with_name(".env"))
 
 
 # Start server.py with the same Python environment as this client
