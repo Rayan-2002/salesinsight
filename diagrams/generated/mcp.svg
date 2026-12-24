@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="564px" preserveAspectRatio="none" style="width:755px;height:564px;" version="1.1" viewBox="0 0 755 564" width="755px" zoomAndPan="magnify"><defs/><g><text fill="#142D48" font-family="sans-serif" font-size="21" lengthAdjust="spacingAndGlyphs" textLength="466" x="148" y="22.4489">Model Context Protocol  /  General architecture</text><!--MD5=[c018863fe2304e0ca952616611326b6e]
+cluster Host--><rect fill="#F3F7FD" height="188" rx="6" ry="6" style="stroke: #91AAC3; stroke-width: 1.5;" width="344" x="66" y="169.6019"/><text fill="#172F48" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="0" x="240" y="186.5678"/><!--MD5=[6e8f311b0aa23032184ffba0ef926f91]
+entity App--><rect fill="#FFFFFF" height="58.1358" rx="6" ry="6" style="stroke: #91AAC3; stroke-width: 1.5;" width="311" x="82.5" y="207.6019"/><text fill="#172F48" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="184" x="92.5" y="232.5678">MCP host  /  AI application</text><text fill="#172F48" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="291" x="92.5" y="251.6357">Manage context, permissions and tool calls</text><!--MD5=[770389ab9df153645bc6ef28055eb2b5]
+entity A--><rect fill="#DDEBFF" height="39.0679" rx="6" ry="6" style="stroke: #91AAC3; stroke-width: 1.5;" width="107" x="110.5" y="302.6019"/><text fill="#172F48" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="87" x="120.5" y="327.5678">MCP client A</text><!--MD5=[b2d39259b6aeabc16b394deeb0238426]
+entity B--><rect fill="#DDEBFF" height="39.0679" rx="6" ry="6" style="stroke: #91AAC3; stroke-width: 1.5;" width="106" x="273" y="302.6019"/><text fill="#172F48" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="86" x="283" y="327.5678">MCP client B</text><!--MD5=[fee662a292a0353a69bd162820bae93b]
+entity User--><ellipse cx="238" cy="46.1019" fill="#DBEAFE" rx="8" ry="8" style="stroke: #26415F; stroke-width: 1.5;"/><path d="M238,54.1019 L238,81.1019 M225,62.1019 L251,62.1019 M238,81.1019 L225,96.1019 M238,81.1019 L251,96.1019 " fill="none" style="stroke: #26415F; stroke-width: 1.5;"/><text fill="#172F48" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="31" x="222.5" y="113.5678">User</text><!--MD5=[d98cb1d0eeb2b90d1ef52cfc0fcf4fea]
+entity Model--><rect fill="#F2EBFD" height="58.1358" rx="6" ry="6" style="stroke: #91AAC3; stroke-width: 1.5;" width="252" x="492" y="207.6019"/><text fill="#172F48" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="116" x="502" y="232.5678">Language model</text><text fill="#172F48" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="232" x="502" y="251.6357">Propose calls and interpret results</text><!--MD5=[6e068d565667c9e269ccd7d3db7b5a95]
+entity Local--><rect fill="#DBF5ED" height="58.1358" rx="6" ry="6" style="stroke: #91AAC3; stroke-width: 1.5;" width="208" x="6" y="409.6019"/><text fill="#172F48" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="118" x="16" y="434.5678">Local MCP server</text><text fill="#172F48" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="188" x="16" y="453.6357">Tools, resources or prompts</text><!--MD5=[7425065d5ecaf9f84cf5f7ac0239ef1c]
+entity Remote--><rect fill="#DBF5ED" height="58.1358" rx="6" ry="6" style="stroke: #91AAC3; stroke-width: 1.5;" width="208" x="254" y="409.6019"/><text fill="#172F48" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="136" x="264" y="434.5678">Remote MCP server</text><text fill="#172F48" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="188" x="264" y="453.6357">Tools, resources or prompts</text><!--MD5=[f9ba5bf973e7832d2ce5ed59077b93f7]
+entity DB--><path d="M50,514.6019 C50,504.6019 110,504.6019 110,504.6019 C110,504.6019 170,504.6019 170,514.6019 L170,542.6698 C170,552.6698 110,552.6698 110,552.6698 C110,552.6698 50,552.6698 50,542.6698 L50,514.6019 " fill="#DBF5ED" style="stroke: #148577; stroke-width: 1.5;"/><path d="M50,514.6019 C50,524.6019 110,524.6019 110,524.6019 C110,524.6019 170,524.6019 170,514.6019 " fill="none" style="stroke: #148577; stroke-width: 1.5;"/><text fill="#172F48" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="100" x="60" y="543.5678">Local database</text><!--MD5=[645d8587175d8f7ad110cd370775931d]
+entity API--><rect fill="#F0FAF7" height="39.0679" rx="6" ry="6" style="stroke: #91AAC3; stroke-width: 1.5;" width="101" x="307.5" y="509.1019"/><text fill="#172F48" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="81" x="317.5" y="534.0678">External API</text><!--MD5=[0214f9738810ef8e203a2a515b7b8642]
+link User to App--><path d="M238,123.1719 C238,148.3619 238,179.2119 238,202.2119 " fill="none" id="User-App" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="238,207.2919,242,198.2919,238,202.2919,234,198.2919,238,207.2919" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="238,117.8419,234,126.8419,238,122.8419,242,126.8419,238,117.8419" style="stroke: #526880; stroke-width: 1.0;"/><text fill="#344E68" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="130" x="239" y="149.43">Questions and answers</text><!--MD5=[7d44fd0a3837572a336f5d849720dbb4]
+link App to Model--><path d="M399.03,236.6019 C428.25,236.6019 458.41,236.6019 486.65,236.6019 " fill="none" id="App-Model" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="491.9,236.6019,482.9,232.6019,486.9,236.6019,482.9,240.6019,491.9,236.6019" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="393.66,236.6019,402.66,240.6019,398.66,236.6019,402.66,232.6019,393.66,236.6019" style="stroke: #526880; stroke-width: 1.0;"/><text fill="#344E68" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="57" x="414.25" y="229.43">Model API</text><!--MD5=[c1f35b1199d96b4c6be86feaf51a81ca]
+link App to A--><path d="M209.38,269.9019 C200.95,279.4119 191.91,289.6119 184.13,298.3919 " fill="none" id="App-A" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="180.42,302.5719,189.3812,298.4856,183.7347,298.8285,183.3918,293.1821,180.42,302.5719" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="212.95,265.8719,203.9888,269.9581,209.6353,269.6152,209.9782,275.2617,212.95,265.8719" style="stroke: #526880; stroke-width: 1.0;"/><!--MD5=[8074c8af15115dd05a6ce6235b1e2665]
+link App to B--><path d="M271.43,269.3219 C281.87,279.2319 293.16,289.9419 302.75,299.0419 " fill="none" id="App-B" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="306.47,302.5719,302.6944,293.4755,302.8429,299.1304,297.188,299.2789,306.47,302.5719" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="267.79,265.8719,271.5845,274.9604,271.4243,269.3058,277.0789,269.1456,267.79,265.8719" style="stroke: #526880; stroke-width: 1.0;"/><!--MD5=[f82ce585e119a76dfbd2a0d55f445ff8]
+link A to Local--><path d="M152.87,346.7019 C144.94,363.5219 134.18,386.3419 125.42,404.9119 " fill="none" id="A-Local" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="123.24,409.5319,130.713,403.1167,125.3841,405.0149,123.4859,399.6861,123.24,409.5319" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="155.2,341.7519,147.7436,348.1864,153.0676,346.2743,154.9796,351.5983,155.2,341.7519" style="stroke: #526880; stroke-width: 1.0;"/><text fill="#344E68" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="84" x="140" y="387.43">MCP over stdio</text><!--MD5=[680f11501cc48172d837b274e61109d3]
+link B to Remote--><path d="M332.6,346.7019 C337.26,363.3719 343.57,385.9519 348.73,404.4419 " fill="none" id="B-Remote" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="350.16,409.5319,351.6023,399.7892,348.8203,404.7147,343.8948,401.9327,350.16,409.5319" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="331.21,341.7519,329.7752,351.4957,332.5534,346.568,337.481,349.3462,331.21,341.7519" style="stroke: #526880; stroke-width: 1.0;"/><text fill="#344E68" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="155" x="345" y="387.43">MCP over Streamable HTTP</text><!--MD5=[a5340ab2b8182c70f619928b442200f8]
+link Local to DB--><path d="M110,472.9819 C110,481.6319 110,490.8719 110,499.2419 " fill="none" id="Local-DB" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="110,504.3319,114,495.3319,110,499.3319,106,495.3319,110,504.3319" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="110,467.9319,106,476.9319,110,472.9319,114,476.9319,110,467.9319" style="stroke: #526880; stroke-width: 1.0;"/><!--MD5=[bd8236f555ffb20a431f3cbbdde300bd]
+link Remote to API--><path d="M358,473.0719 C358,483.3619 358,494.4619 358,503.9519 " fill="none" id="Remote-API" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="358,509.0319,362,500.0319,358,504.0319,354,500.0319,358,509.0319" style="stroke: #526880; stroke-width: 1.0;"/><polygon fill="#526880" points="358,467.9319,354,476.9319,358,472.9319,362,476.9319,358,467.9319" style="stroke: #526880; stroke-width: 1.0;"/><!--MD5=[283f4a773d260f0515d083b7a7bd3f30]
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam roundCorner 12
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam defaultFontColor #172F48
+skinparam titleFontSize 21
+skinparam titleFontColor #142D48
+skinparam arrowColor #526880
+skinparam arrowFontColor #344E68
+skinparam arrowFontSize 12
+skinparam rectangleBorderColor #91AAC3
+skinparam rectangleBackgroundColor #FFFFFF
+skinparam databaseBorderColor #148577
+skinparam databaseBackgroundColor #DBF5ED
+skinparam actorBorderColor #26415F
+skinparam actorBackgroundColor #DBEAFE
+skinparam nodesep 40
+skinparam ranksep 36
+
+title Model Context Protocol  /  General architecture
+
+actor "User" as User
+rectangle " " as Host #F3F7FD {
+  rectangle "**MCP host  /  AI application**\nManage context, permissions and tool calls" as App
+  rectangle "**MCP client A**" as A #DDEBFF
+  rectangle "**MCP client B**" as B #DDEBFF
+}
+rectangle "**Language model**\nPropose calls and interpret results" as Model #F2EBFD
+rectangle "**Local MCP server**\nTools, resources or prompts" as Local #DBF5ED
+rectangle "**Remote MCP server**\nTools, resources or prompts" as Remote #DBF5ED
+database "Local database" as DB
+rectangle "External API" as API #F0FAF7
+
+User <- -> App : Questions and answers
+App <-> Model : Model API
+App <- -> A
+App <- -> B
+A <- -> Local : MCP over stdio
+B <- -> Remote : MCP over Streamable HTTP
+Local <- -> DB
+Remote <- -> API
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 11:22:07 CET 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

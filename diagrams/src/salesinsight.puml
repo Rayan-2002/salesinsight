@@ -1,0 +1,45 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam roundCorner 12
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam defaultFontColor #172F48
+skinparam titleFontSize 21
+skinparam titleFontColor #142D48
+skinparam arrowColor #526880
+skinparam arrowFontColor #344E68
+skinparam arrowFontSize 12
+skinparam rectangleBorderColor #91AAC3
+skinparam rectangleBackgroundColor #FFFFFF
+skinparam databaseBorderColor #148577
+skinparam databaseBackgroundColor #DBF5ED
+skinparam actorBorderColor #26415F
+skinparam actorBackgroundColor #DBEAFE
+skinparam nodesep 40
+skinparam ranksep 36
+
+title SalesInsight  /  Project architecture
+
+actor "Business user" as User
+rectangle "**Streamlit**\nQuestions, answers and result tables" as UI #EAF2FF
+rectangle " " as Host #F3F7FD {
+  rectangle "**FastAPI backend  /  MCP host**\nManage context and check tool permissions" as Chat
+  rectangle "**MCP client**\nDiscover and call sales tools" as Client #DDEBFF
+}
+rectangle "**OpenAI model**\nPropose a tool call\nExplain the results" as Model #F2EBFD
+
+rectangle " " as Server #F0FAF7 {
+  rectangle "**Local Python MCP server**\nValidate dates and result limits" as Check
+  rectangle "**Read-only tools**\nsales_by_month\ntop_products\nsales_by_region" as Tools #DBF5ED
+}
+database "**SQLite**\nCustomers, products,\norders and order items" as DB
+
+User <-> UI
+UI <--> Chat : HTTP / JSON
+Chat <-> Model : Model API
+Chat <--> Client
+Client <--> Check : MCP over stdio
+Check <-> Tools
+Tools <--> DB : Parameterized SQL
+@enduml

@@ -1,0 +1,44 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam roundCorner 12
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam defaultFontColor #172F48
+skinparam titleFontSize 21
+skinparam titleFontColor #142D48
+skinparam arrowColor #526880
+skinparam arrowFontColor #344E68
+skinparam arrowFontSize 12
+skinparam rectangleBorderColor #91AAC3
+skinparam rectangleBackgroundColor #FFFFFF
+skinparam databaseBorderColor #148577
+skinparam databaseBackgroundColor #DBF5ED
+skinparam actorBorderColor #26415F
+skinparam actorBackgroundColor #DBEAFE
+skinparam nodesep 40
+skinparam ranksep 36
+
+title Model Context Protocol  /  General architecture
+
+actor "User" as User
+rectangle " " as Host #F3F7FD {
+  rectangle "**MCP host  /  AI application**\nManage context, permissions and tool calls" as App
+  rectangle "**MCP client A**" as A #DDEBFF
+  rectangle "**MCP client B**" as B #DDEBFF
+}
+rectangle "**Language model**\nPropose calls and interpret results" as Model #F2EBFD
+rectangle "**Local MCP server**\nTools, resources or prompts" as Local #DBF5ED
+rectangle "**Remote MCP server**\nTools, resources or prompts" as Remote #DBF5ED
+database "Local database" as DB
+rectangle "External API" as API #F0FAF7
+
+User <--> App : Questions and answers
+App <-> Model : Model API
+App <--> A
+App <--> B
+A <--> Local : MCP over stdio
+B <--> Remote : MCP over Streamable HTTP
+Local <--> DB
+Remote <--> API
+@enduml
