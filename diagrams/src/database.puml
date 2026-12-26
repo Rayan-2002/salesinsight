@@ -1,0 +1,124 @@
+@startuml
+
+title SalesInsight - SQLite database schema
+
+hide circle
+skinparam shadowing false
+skinparam linetype ortho
+skinparam nodesep 90
+skinparam ranksep 55
+skinparam ArrowColor #475569
+skinparam defaultFontName SansSerif
+
+' ==========================================
+' CUSTOMERS
+' ==========================================
+
+entity "customers" as C #E0F2FE {
+    * customer_id : INTEGER <<PK>>
+    --
+    * first_name : TEXT
+    * last_name : TEXT
+    * email : TEXT <<UNIQUE>>
+    * city : TEXT
+    * country : TEXT
+    * created_at : TEXT = CURRENT_TIMESTAMP
+    .. Checks ..
+    length(email) <= 100
+}
+
+' ==========================================
+' PRODUCTS
+' ==========================================
+
+entity "products" as P #DCFCE7 {
+    * product_id : INTEGER <<PK>>
+    --
+    * sku : TEXT <<UNIQUE>>
+    * name : TEXT
+    * category : TEXT
+    * unit_price_cents : INTEGER
+    * stock_quantity : INTEGER = 0
+    * is_active : INTEGER = 1
+    * created_at : TEXT = CURRENT_TIMESTAMP
+    .. Checks ..
+    unit_price_cents >= 0 and stock_quantity >= 0
+    is_active in (0, 1)
+}
+
+' ==========================================
+' ORDERS
+' ==========================================
+
+entity "orders" as O #DBEAFE {
+    * order_id : INTEGER <<PK>>
+    --
+    * customer_id : INTEGER <<FK>>
+    * placed_at : TEXT = CURRENT_TIMESTAMP
+    * status : TEXT = 'pending'
+    * shipping_address : TEXT
+    * shipping_region : TEXT
+    completed_at : TEXT
+    .. Checks ..
+    status in (pending, processing, completed, cancelled)
+    completed_at present exactly when completed
+    completed_at >= placed_at when present
+}
+
+' ==========================================
+' ORDER ITEMS
+' ==========================================
+
+entity "order_items" as I #DCFCE7 {
+    * order_item_id : INTEGER <<PK>>
+    --
+    * order_id : INTEGER <<FK>>
+    * product_id : INTEGER <<FK>>
+    * quantity : INTEGER = 1
+    * unit_price_cents : INTEGER
+    line_total_cents : INTEGER <<GENERATED STORED>>
+    .. Checks and stored calculation ..
+    quantity > 0 and unit_price_cents >= 0
+    line_total_cents = quantity * unit_price_cents
+}
+
+' ==========================================
+' PAYMENTS
+' ==========================================
+
+entity "payments" as T #FEF3C7 {
+    * payment_id : INTEGER <<PK>>
+    --
+    * order_id : INTEGER <<FK>>
+    * payment_date : TEXT = CURRENT_TIMESTAMP
+    processed_at : TEXT
+    * kind : TEXT
+    * amount_cents : INTEGER
+    * fee_cents : INTEGER = 0
+    * payment_method : TEXT
+    * status : TEXT = 'pending'
+    failure_reason : TEXT
+    .. Checks ..
+    kind in (charge, refund)
+    payment_method in (card, paypal, sepa_transfer)
+    status in (pending, successful, failed)
+    amount_cents > 0 and fee_cents >= 0
+    processed_at is NULL exactly when pending
+    processed_at >= payment_date when present
+    failure_reason allowed only for failed payments
+    .. Partial unique index ..
+    one_successful_charge_per_order
+    UNIQUE (order_id) WHERE kind = 'charge'
+    AND status = 'successful'
+}
+
+' ==========================================
+' RELATIONSHIPS
+' ==========================================
+
+C ||-o{ O : places
+O ||--o{ I : contains
+P ||-o{ I : appears in
+O ||-o{ T : has
+
+@enduml
